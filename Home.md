@@ -1,0 +1,3 @@
+Welcome to the Logging-equipment-production wiki!
+
+This is production data are thousands of observations from 9 timber harvesting operators measuring the delay and production for each machine. The purpose is to first determine the sample size past which additional samples will no longer provide enough additional precision to justify the cost of sampling. And second to determine the distribution of the delays between each productive task performed by each machine. I am not uploading the data and operator names for confidentiality reasons. 
